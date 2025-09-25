@@ -1,0 +1,31 @@
+This project MERN stack for restaurant
+1- for Admin
+only admin can add category, and food for each category
+can access to admin by:
+username:mohamedashraf366@gmail.com
+password:1
+
+-------------------------------------------------------------------------------------------------------------------
+2- Normal user
+can order food after login/register
+if user is not loggedin/registered, can add food to list
+--------------------------------------------------------------------------------------------------------
+you can try website live by:
+https://mern-1-frontend-restaurant.vercel.app/
+
+For backend: https://mern1-restaurant-backend.onrender.com/
+
+frontend deployed through vercel
+backend deployed through render
+--------------------------------------------------------------------------------------------------------------------
+to operate the project locally on your device
+1- on frontend folder
+npm install( to install node_modules)
+npm run dev
+
+2- on backend folder
+npm install( to install node_modules)
+nodemon server.js
+
+kindly be noted that backend deployed by render, so if you need to run on localhost, you can change the link in frontend folder, and put localhaost:3000
+
