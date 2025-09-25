@@ -87,11 +87,11 @@ function AddCategory() {
             <div data-aos="zoom-in-left" className="col-span-12 md:col-span-8">
                 <div className="mb-5 w-full">
                     <label htmlFor="name" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Category name</label>
-                    <input type="text" name='name' value={form.name} onChange={handleChange} id="name" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" autoFocus placeholder="Pizza" required />
+                    <input type="text" name='name' value={form.name} onChange={handleChange} id="name" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" autoFocus placeholder="Category Name" required />
                 </div>
                 <div className="mb-5 w-full">
                     <label htmlFor="description" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Description of Category</label>
-                    <textarea rows={8} type="text" name='description' value={form.description} onChange={handleChange} id="description" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Pizza" required ></textarea>
+                    <textarea rows={8} type="text" name='description' value={form.description} onChange={handleChange} id="description" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Description for category" required ></textarea>
                 </div>
                <button type='submit' className="cursor-pointer text-white hover:bg-yellow-400 bg-yellow-500 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-yellow-600 dark:hover:bg-yellow-700 dark:focus:ring-yellow-800">Save Category</button>
                 {error && <p className="text-red-500 font-bold mt-4">{error}</p>}

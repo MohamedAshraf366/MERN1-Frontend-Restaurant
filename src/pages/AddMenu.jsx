@@ -111,32 +111,32 @@ function AddMenu() {
 {/* ///////////////////////////////////////////////////////////////////////////////////////////////////////////////// */}
             <div data-aos="zoom-in-left" className="col-span-12 md:col-span-8">
                 <div className="mb-5 w-full">
-                    <label htmlFor="name" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Category name</label>
-                    <input type="text" name='name' value={form.name} onChange={handleChange} id="name" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" autoFocus placeholder="Pizza" required />
+                    <label htmlFor="name" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Menu Food Name</label>
+                    <input type="text" name='name' value={form.name} onChange={handleChange} id="name" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" autoFocus placeholder="Menu Food" required />
                 </div>
 
                 <div className="mb-5 w-full">
-                    <label htmlFor="description" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">description of Category</label>
-                    <input type="text" name='description' value={form.description} onChange={handleChange} id="description" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Pizza" required />
+                    <label htmlFor="description" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">description of Menu Food</label>
+                    <input type="text" name='description' value={form.description} onChange={handleChange} id="description" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Menu Food" required />
                 </div>
 
                 <div className="mb-5 w-full">
-                    <label htmlFor="price" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">price of Category</label>
-                    <input min={1} type="number" step={0.01} name='price' value={form.price} onChange={handleChange} id="price" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Pizza" required />
+                    <label htmlFor="price" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">price of Menu Food</label>
+                    <input min={1} type="number" step={0.01} name='price' value={form.price} onChange={handleChange} id="price" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Menu Food" required />
                 </div>
 
                 <div className="mb-5 w-full">
-                    <label htmlFor="available" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Category Avaliability</label>
+                    <label htmlFor="available" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Menu Food Avaliability</label>
                     <select name='available' value={form.available} onChange={(e)=>setform({...form, available:e.target.value === 'true'})}
-                     id="available" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Pizza" required>
+                     id="available" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Menu Food" required>
                         <option value={'true'}>Yes</option>
                         <option value={'false'}>No</option>
                     </select>
                 </div>
 
                 <div className="mb-5 w-full">
-                    <label htmlFor="category" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">category</label>
-                    <select name='category' value={form.category} onChange={handleChange} id="category" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Pizza" required>
+                    <label htmlFor="category" className="text-xl block mb-2 font-medium text-gray-900 dark:text-white">Category</label>
+                    <select name='category' value={form.category} onChange={handleChange} id="category" className="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-yellow-500 focus:border-yellow-500 block w-full p-2.5" placeholder="Type of Menu Food" required>
                         <option  disabled value=''>Choose Your Category</option>
                         
                             {category.map((cat)=>(

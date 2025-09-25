@@ -11,7 +11,9 @@ function FoodListCart() {
     let{cart,deleteFromCart, EmptyCart, updateCart} = useCart()
     let token = localStorage.getItem('token')
     let userId = localStorage.getItem('userId')
-    let totalPrice = cart.reduce((sum, item)=>sum+(item.menu.price*item.qty),0)
+let totalPrice = Number(
+  cart.reduce((sum, item) => sum + (item.menu.price * item.qty)-1, 0).toFixed(2)
+)
     useEffect(()=>{
         let demo = new CountUp('myTargetElement', totalPrice);
         if (!demo.error) {
@@ -39,7 +41,7 @@ function FoodListCart() {
                 <div className="p-5 flex flex-col items-center justify-center ">
                     <p className="mb-2 text-2xl font-bold tracking-tight text-gray-900 line-clamp-1">{item.menu.name}</p>
                     <p className="mb-3 font-normal text-gray-700 dark:text-gray-400 line-clamp-1">{item.menu.description}</p>
-                    <p>{item.menu.price*item.qty} EGP</p>
+                    <p>{(item.menu.price*item.qty).toFixed(2)} EGP</p>
                     <p className='mt-4 flex items-center'>
                     <FaMinus onClick={() => updateCart(item.menu._id, item.qty - 1, userId)}
                     className='text-red-500 text-3xl cursor-pointer hover:text-red-600' />
@@ -60,8 +62,7 @@ function FoodListCart() {
         </div>
 
         <div className='text-center mt-16 text-4xl'>
-            <p>Your Total is: <span id='myTargetElement' className='font-bold'>{totalPrice}</span> EGP</p>
-            <Link className='inline-block mt-4 text-white bg-amber-400 rounded-xl p-3 '>Checkout</Link>
+<p>Your Total is: <span id='myTargetElement' className='font-bold'>{totalPrice}</span> EGP</p>            <Link className='inline-block mt-4 text-white bg-amber-400 rounded-xl p-3 '>Checkout</Link>
         </div>
     </section>
   )
